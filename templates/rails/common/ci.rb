@@ -1,3 +1,5 @@
+apply 'gem/ci.rb'
+
 append_file 'Gemfile', <<~RUBY
 	
 	# CI-specific
@@ -9,10 +11,3 @@ append_file 'Gemfile', <<~RUBY
 	  gem "rails", "~> \#{rails_version}.0"
 	end
 RUBY
-
-insert_into_file 'README.md', <<~MARKDOWN, after: /^# .+\n+/
-	![GitHub Actions Workflow Status](
-		https://img.shields.io/github/actions/workflow/status/#{github_username}/#{name}/ci.yml
-	)
-
-MARKDOWN
