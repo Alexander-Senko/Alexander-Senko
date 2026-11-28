@@ -1,0 +1,60 @@
+templates/rails/application.rb
+  s_5573f289de77fd::t_be3a6f0c64e508 4
+templates/gem/spec.rb
+  s_5573f289de77fd::t_8ff65022877522 25
+  s_5573f289de77fd::t_5c0b6a8557d96f 7
+  s_5573f289de77fd::t_fa7baa399cd9ac 4,10,16
+  s_5573f289de77fd::t_f9de93d4356c3c 18
+  s_5573f289de77fd::t_3d23a464b9cc16 23
+  s_5573f289de77fd::t_9652d6215574bb 24
+  s_5573f289de77fd::t_31d72cd0cb6393 6
+  s_5573f289de77fd::t_a25e9bf67b4022 19
+  s_5573f289de77fd::t_45ea94422cec83 1
+  h_3633b6af39cc3f 13,20
+  s_5573f289de77fd::t_7818df2a833199 2
+  s_5573f289de77fd::t_b2f230ca03f37b 14
+  s_5573f289de77fd::t_434e2e7d03db27 9
+  s_5573f289de77fd::t_20a13c46525efb 8
+  s_5573f289de77fd::t_a86ef557b24714 3
+  s_5573f289de77fd::t_7ffedcd0378e8e 5
+  s_5573f289de77fd::t_2aa34d33bfe44f 15
+  h_3633b6af39cc3f 11-12
+templates/info/framework.rb
+  h_3633b6af39cc3f 1-2
+  s_5573f289de77fd::t_9144fb506d4654 3-15
+templates/info/project.rb
+  s_5573f289de77fd::t_f339b423251158 4
+  s_5573f289de77fd::t_cabfbd8cba12e3 1-3
+  s_5573f289de77fd::t_e0d97111897196 5-7
+  h_3633b6af39cc3f 8-12
+templates/info/user.rb
+  s_5573f289de77fd::t_108fda207b088c 3-4,6-7,9-15
+  s_5573f289de77fd::t_24d0aa74a89fec 8
+  h_3633b6af39cc3f 1-2
+  s_5573f289de77fd::t_48f12bf28fbe25 5
+templates/rails/common/rspec.rb
+  h_3633b6af39cc3f 11
+templates/rails/engine.rb
+  s_5573f289de77fd::t_7a6c8e50bf7920 4-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "98779f739db087f5ba21412110cac321f7b8349c",
+  "prompts": {},
+  "humans": {
+    "h_3633b6af39cc3f": {
+      "author": "Alexander Senko <Alexander.Senko@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_5573f289de77fd": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1795787438716",
+        "model": "unknown"
+      },
+      "human_author": "Alexander Senko <Alexander.Senko@gmail.com>"
+    }
+  }
+}
