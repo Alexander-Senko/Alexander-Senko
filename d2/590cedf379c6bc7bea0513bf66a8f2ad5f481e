@@ -2,7 +2,7 @@ templates/gem/rspec/its.rb
   h_3633b6af39cc3f 1-9
 templates/gem.rb
   s_5573f289de77fd::t_ca0d9aab7b5ff1 5
-  h_3633b6af39cc3f 1-3,6-13,15-39
+  h_3633b6af39cc3f 1-3,4,6-13,15-39
   s_e0fd20a8ee2d26::t_38827e29f00258 14
   h_3633b6af39cc3f 4
 templates/gem/rspec.rb
