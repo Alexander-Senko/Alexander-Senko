@@ -1,0 +1,14 @@
+templates/rails/common/ci.rb
+  h_3633b6af39cc3f 14-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "025a7e51aee297db6ab45574816958fab955bffe",
+  "prompts": {},
+  "humans": {
+    "h_3633b6af39cc3f": {
+      "author": "Alexander Senko <Alexander.Senko@gmail.com>"
+    }
+  }
+}
