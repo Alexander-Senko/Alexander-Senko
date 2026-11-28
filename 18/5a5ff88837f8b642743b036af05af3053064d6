@@ -1,0 +1,112 @@
+templates/gem/rspec/method.rb
+  h_3633b6af39cc3f 2,4-9
+templates/gem/simplecov.rb
+  h_3633b6af39cc3f 2,10-16,21-27
+  s_2a8e4e07cb629c::t_aee13e1cc18111 20
+  s_2a8e4e07cb629c::t_507ade38073b8d 6
+  s_2a8e4e07cb629c::t_b1ea193282472c 7-9,17-19
+  s_2a8e4e07cb629c::t_82e8ef16d941bf 4-5
+templates/gem/ci.rb
+  s_e0fd20a8ee2d26::t_1198d06f9d49ea 16-21
+  s_5573f289de77fd::t_14343a50ebc358 5
+  s_e0fd20a8ee2d26::t_115c12b891eef0 2-3
+  s_e0fd20a8ee2d26::t_9486f6751c20cd 6-13
+  s_5573f289de77fd::t_c43e7fb5126eb1 15
+  s_e0fd20a8ee2d26::t_28a590dfcf2b26 1
+templates/rails/common/simplecov.rb
+  h_3633b6af39cc3f 1
+templates/rails/common/rspec/its.rb
+  s_2a8e4e07cb629c::t_be9660946a758a 1
+templates/rails/common/rspec.rb
+  s_2a8e4e07cb629c::t_7382fdb5f325ea 6
+  s_2a8e4e07cb629c::t_aab51f9fb6c664 1
+templates/gem.rb
+  h_3633b6af39cc3f 1-3,6,8-10,12-13,14,16,18-20,22-27,29-31,33-40
+  s_5573f289de77fd::t_ca0d9aab7b5ff1 5
+  s_e0fd20a8ee2d26::t_38827e29f00258 15
+templates/gem/rspec/its.rb
+  h_3633b6af39cc3f 2,4-9
+templates/rails/common/rspec/method.rb
+  s_2a8e4e07cb629c::t_8c132ee8f10b3f 1
+templates/rails/common/ci.rb
+  s_e0fd20a8ee2d26::t_feaf22e07bf1fe 2
+  h_3633b6af39cc3f 1
+templates/gem/rspec.rb
+  h_3633b6af39cc3f 2,10-30
+  s_2a8e4e07cb629c::t_1b9c7981b94a26 7-9
+  s_2a8e4e07cb629c::t_1f28ce4273bb0b 6
+  s_2a8e4e07cb629c::t_d0c1b036d7d8c5 4-5
+templates/gem/authors.rb
+  s_5573f289de77fd::t_e63919c7e2a04a 1
+  s_5573f289de77fd::t_6f4fc3e02cac22 18
+  s_9a5441f11b17b6::t_d05a20ec557937 9,19
+  s_5573f289de77fd::t_44673f10785d2b 8
+  s_5573f289de77fd::t_d0a6aaa3b95dee 14-15
+  s_5573f289de77fd::t_81dc2913019a58 12
+  s_5573f289de77fd::t_b10a13a11e5740 16
+  s_5573f289de77fd::t_eb4df590cb0297 17
+  h_3633b6af39cc3f 7
+  s_5573f289de77fd::t_ec75a461bdc917 6
+  s_5573f289de77fd::t_a54585f157cecd 2
+  s_5573f289de77fd::t_20963cc51aa81f 11
+  s_5573f289de77fd::t_79d6bc1a42e8de 10
+  s_5573f289de77fd::t_c598f34ebbb881 13
+  s_5573f289de77fd::t_1a26983ac7a2de 3
+  s_5573f289de77fd::t_81b000e27ad7c2 4-5
+templates/rails/engine.rb
+  h_3633b6af39cc3f 16
+templates/gem/authors.rb.tt
+  s_5573f289de77fd::t_b29d1da4d1e590 8-9
+  s_5573f289de77fd::t_7cb8b99a67d463 5
+  s_5573f289de77fd::t_d438e7ec7d5751 3
+  s_5573f289de77fd::t_887eb122077efb 10
+  s_9a5441f11b17b6::t_7103f8c509d8fe 6-7,11-13
+  s_9a5441f11b17b6::t_ffc00edd0693ec 1-2,4
+templates/utils.rb
+  h_3633b6af39cc3f 25-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "185a5ff88837f8b642743b036af05af3053064d6",
+  "prompts": {},
+  "humans": {
+    "h_3633b6af39cc3f": {
+      "author": "Alexander Senko <Alexander.Senko@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_2a8e4e07cb629c": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1794817992359",
+        "model": "unknown"
+      },
+      "human_author": "Alexander Senko <Alexander.Senko@gmail.com>"
+    },
+    "s_5573f289de77fd": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1795787438716",
+        "model": "unknown"
+      },
+      "human_author": null
+    },
+    "s_9a5441f11b17b6": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "2e61ea2a-ecc0-4ec8-8a35-3214191fce4a",
+        "model": "unknown"
+      },
+      "human_author": "Alexander Senko <Alexander.Senko@gmail.com>"
+    },
+    "s_e0fd20a8ee2d26": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1795185484663",
+        "model": "unknown"
+      },
+      "human_author": "Alexander Senko <Alexander.Senko@gmail.com>"
+    }
+  }
+}
