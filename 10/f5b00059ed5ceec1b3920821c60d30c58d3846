@@ -1,0 +1,34 @@
+templates/rails/engine.rb
+  h_3633b6af39cc3f 15
+templates/gem/spec.rb
+  h_3633b6af39cc3f 27
+  s_d14e1e24af2355::t_e6aa085b4c1069 29
+  s_d14e1e24af2355::t_6ee47954cc5e2e 28
+  s_d14e1e24af2355::t_d2793fbb1968c3 30
+  s_d14e1e24af2355::t_dee155f37ee2ad 31
+  s_d14e1e24af2355::t_0ea57429e3bac4 33
+  s_d14e1e24af2355::t_062f4f4bf8a495 32
+templates/rails/common/rbs.rb
+  h_3633b6af39cc3f 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "10f5b00059ed5ceec1b3920821c60d30c58d3846",
+  "prompts": {},
+  "humans": {
+    "h_3633b6af39cc3f": {
+      "author": "Alexander Senko <Alexander.Senko@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_d14e1e24af2355": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1795963493769",
+        "model": "unknown"
+      },
+      "human_author": "Alexander Senko <Alexander.Senko@gmail.com>"
+    }
+  }
+}
